@@ -1,3 +1,4 @@
+import useDeviceDetect from "@/libs/hooks/useDeviceDetect";
 import { useState } from "react";
 import type { NextPage } from "next";
 import { Box, Button, Menu, MenuItem, Pagination, Stack, Typography } from "@mui/material";
@@ -15,6 +16,9 @@ const PropertyList: NextPage = () => {
   const [sort, setSort] = useState(0);
   const [anchor, setAnchor] = useState<HTMLElement | null>(null);
   const [favorites, setFavorites] = useState(() => listings.map(p => p.id));
+  const device = useDeviceDetect();
+  if (device === "mobile") return <Stack>PROPERTY LIST MOBILE</Stack>;
+
   const properties = listings.filter(p => matches(p, filters));
   if (sort) properties.sort((a, b) => sort === 1 ? a.price - b.price : b.price - a.price);
 

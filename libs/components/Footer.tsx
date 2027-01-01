@@ -1,3 +1,4 @@
+import useDeviceDetect from "@/libs/hooks/useDeviceDetect";
 import { Box, Stack } from "@mui/material";
 import FacebookOutlinedIcon from "@mui/icons-material/FacebookOutlined";
 import InstagramIcon from "@mui/icons-material/Instagram";
@@ -5,6 +6,16 @@ import TelegramIcon from "@mui/icons-material/Telegram";
 import TwitterIcon from "@mui/icons-material/Twitter";
 
 const Footer = () => {
+  const device = useDeviceDetect();
+  if (device === "mobile") {
+    return (
+      <Stack className="footer-container">
+        <span>© Nestar - All rights reserved. Nestar 2024</span>
+        <span>Privacy · Terms · Sitemap</span>
+      </Stack>
+    );
+  }
+
   return (
     <Stack className={"footer-container"}>
       <Stack className={"main"}>

@@ -1,0 +1,32 @@
+#mobile-wrap {
+  min-height: 100vh;
+  min-height: 100dvh;
+
+  #top .navbar {
+    min-height: 100px;
+    flex-flow: row wrap;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 3%;
+    gap: 4px;
+    font-size: clamp(12px, 3.3vw, 16px);
+    font-weight: 600;
+    a { padding: 14px 0; }
+  }
+
+  #main {
+    flex: 1;
+    padding: 20px 4%;
+  }
+
+  #footer .footer-container {
+    height: 150px;
+    background: #181a20;
+    color: white;
+    text-align: center;
+    justify-content: center;
+    padding: 16px;
+    font-size: 14px;
+    gap: 12px;
+  }
+}
