@@ -26,7 +26,7 @@ const HeaderFilter = () => {
             <span>Advanced</span>
           </Box>
           <Box className={"search-btn"}>
-            <img src="/img/icons/search_white.svg" />
+            <img src="/img/icons/search_white.svg" alt="Search" />
           </Box>
         </Stack>
       </Stack>
